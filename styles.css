@@ -1,0 +1,48 @@
+body {
+  background-color: #fff8f0; /* cream */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: #b30000 !important;
+}
+
+.navbar-brand {
+  color: #fff !important;
+}
+
+.nav-link {
+  color: #ffe5e5 !important;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #b30000;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #800000;
+}
+
+.btn-warning {
+  background-color: #ffcc00;
+  border: none;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+}
+
+/* Background image */
+.bg-image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
